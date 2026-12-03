@@ -10,11 +10,11 @@
 職業 / 学生  
 
 ### スキル
-**使える**  
+**技術スタック**  
 ![Use skill](https://skillicons.dev/icons?i=py,linux,raspberrypi)  
 
 **学習中**  
-![study skill](https://skillicons.dev/icons?i=unity,c#)  
+![study skill](https://skillicons.dev/icons?i=unity,cs)  
 
 **環境**  
 ![Use](https://skillicons.dev/icons?i=windows,raspberrypi,vscode,notion,gmail)   
@@ -28,26 +28,24 @@ issueまでお気軽にどうぞ！
 <summary>English</summary>
 
 # Welcome to my page!
-Hi! I'm syo-yu. If we haven't met yet, nice to meet you. If we have, good to see you again!
+Hi! I'm syo-yu. 
 
-### about me
-Use laungage / Japanese  
-From / Japan
-My status / School Student
+### About Me
+* **Language:** Japanese  
+* **From:** Japan  
+* **Status:** Student
 
-### My Skill
+### My Skills
 
-
-
-**Can Use**  
-![Use skill](https://skillicons.dev/icons?i=py,linux,raspberrypi)  
+**Tech Stack**  
+![Tech Stack](https://skillicons.dev/icons?i=py,linux,raspberrypi)  
   
-**Study now**  
-![study skill](https://skillicons.dev/icons?i=unity,c#)    
+**Currently Learning**  
+![Currently Learning](https://skillicons.dev)    
 
-**Dev by**  
-![Use](https://skillicons.dev/icons?i=windows,raspberrypi,vscode,notion,gmail)   
+**Tools & Environment**  
+![Tools & Environment](https://skillicons.dev/icons?i=windows,raspberrypi,vscode,notion,gmail)   
 
 ### Contact  
-Please reach out via GitHub Issues.
+Please feel free to reach out via GitHub Issues!
 </details>
